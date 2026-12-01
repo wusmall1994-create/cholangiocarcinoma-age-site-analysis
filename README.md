@@ -104,3 +104,14 @@ python scripts/figure_endpoint_comparisons.py
 ~~~
 
 Table A40 covers 12,734 records from 12,734 patients with sequence 00 or 01. Table A41 gives the common biliary minus SEER paired differences in percentage points across three ridge penalties for the full and first-sequenced cohorts. The original theta 0.1 intervals and alternative penalties use the same 2,000 seeded patient-cluster draws. Aggregate outputs and five-year Figure 3 counts are under results/sequence_sensitivity.
+
+## Age-band cumulative incidence and reporting audit
+
+Set the input environment variables documented above and run from the repository root.
+
+```sh
+Rscript scripts/age_band_cumulative_incidence.R scripts/run_unified_ridge.R results/age_band/A42.csv
+Rscript scripts/unpenalized_endpoint_contrast.R results/age_band/unpenalized_age75.csv
+```
+
+Table A42 reports crude Aalen–Johansen risks, site risk differences and paired changes with 2,000 patient-cluster resamples. The unpenalized age-75 contrast is stored on the probability scale. Figure 3 source data are in `results/endpoint_sensitivity/Fig3_source.csv`. A8 contains the five selected reports in the focused reporting audit.

@@ -26,8 +26,23 @@
   },
   {
     "file": "README.md",
-    "bytes": 12538,
-    "sha256": "4364676f952c2092f3dbf5f03b5272c84639ee81480d795502d5592b6f1dbc89"
+    "bytes": 13232,
+    "sha256": "aea730a18d07c378f9712ac6316224f6f943cc345d10fa9aa6cc934a727ac0c0"
+  },
+  {
+    "file": "results/age_band/A42.csv",
+    "bytes": 1165,
+    "sha256": "a2b4be27873ac41c0e35a53b16a7b1ac2cc1fc831d6cfe9c6f4f3692e23aa36b"
+  },
+  {
+    "file": "results/age_band/A8_reporting_audit.csv",
+    "bytes": 1544,
+    "sha256": "5a846e64cd5fbb99d8aa1c956e260319f52f3acbceab3abce977ffc5a452f4e7"
+  },
+  {
+    "file": "results/age_band/unpenalized_age75.csv",
+    "bytes": 97,
+    "sha256": "d56bf46269a286f06ddff381cb68c86870b34c05c0939459405e005556c0fb0d"
   },
   {
     "file": "results/allcause_eligibility/allcause_contrasts_with_CI.csv",
@@ -830,6 +845,11 @@
     "sha256": "8104b3afcb1d8f99c3e5f7f9c6755dbf7370fbe263c549276e22f5c95be56f22"
   },
   {
+    "file": "scripts/age_band_cumulative_incidence.R",
+    "bytes": 2253,
+    "sha256": "789a002998aed2cc802f983d6583cd59cd3d4a14e39c2c48af7bf39b074e00c0"
+  },
+  {
     "file": "scripts/age_risk_contrasts.R",
     "bytes": 1373,
     "sha256": "e3dd86554e5dcdf38f03a135e61f0ebe24defbc898413635084ec3b4c59bc089"
@@ -973,5 +993,10 @@
     "file": "scripts/summarize_unified_ridge.R",
     "bytes": 3393,
     "sha256": "767cf3322eaadee31b024b21964bcfd6c0939aea8ac808734635429d10e71435"
+  },
+  {
+    "file": "scripts/unpenalized_endpoint_contrast.R",
+    "bytes": 422,
+    "sha256": "79bd47e2ac283a27c125cc0edb62ce8fe3ea2be2421b94906ffc47bb31808ba7"
   }
 ]
