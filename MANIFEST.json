@@ -12,12 +12,12 @@
   {
     "file": ".zenodo.json",
     "bytes": 1684,
-    "sha256": "0653741667f3ff0ca6f423b0ecff59ad368bc934c52f78a516b681343d7c69e7"
+    "sha256": "90e93e6b1b1f525ae0b184d31913428951d1d7c4ba2af50cba108c35c4555f32"
   },
   {
     "file": "CITATION.cff",
     "bytes": 1391,
-    "sha256": "bc1b80b777b5f2805b14a85ae90e6c075d68fa745a04f48389cdc8221daefdcb"
+    "sha256": "39024725c431199d7cc3a3fdc68ae56d996e962a51608c976502f60d58a6f3de"
   },
   {
     "file": "LICENSE",
