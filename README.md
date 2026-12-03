@@ -114,4 +114,4 @@ Rscript scripts/age_band_cumulative_incidence.R scripts/run_unified_ridge.R resu
 Rscript scripts/unpenalized_endpoint_contrast.R results/age_band/unpenalized_age75.csv
 ```
 
-Table A42 reports crude Aalen–Johansen risks, site risk differences and paired changes with 2,000 patient-cluster resamples. The unpenalized age-75 contrast is stored on the probability scale. Figure 3 source data are in `results/endpoint_sensitivity/Fig3_source.csv`. A8 contains the five selected reports in the focused reporting audit.
+Table A42 reports crude Aalen–Johansen risks, site risk differences and paired changes with 2,000 patient-cluster resamples. The unpenalized age-75 contrast is stored on the probability scale. Figure 3 uses the bidirectional death counts in `results/sequence_sensitivity/Fig3_counts.csv`. A8 contains the five selected reports in the focused reporting audit.
